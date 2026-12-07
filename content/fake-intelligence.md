@@ -2,7 +2,7 @@
 title = "Fake Intelligence"
 date = 2025-04-08T16:40:24+05:45
 [taxonomies]
-tags = ["realizations"]
+tags = ["realization"]
 +++
 
 I realize that I had a personality that revolved around being smart. That I 
