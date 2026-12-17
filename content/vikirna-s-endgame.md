@@ -1,8 +1,8 @@
 +++
-title = "Vikirna's Endgame"
+title = "Faulty's Endgame"
 date = 2026-12-16T19:43:22+05:45
 [taxonomies]
-tags = ["vikirna"]
+tags = ["faulty"]
 +++
 
 ## my take
