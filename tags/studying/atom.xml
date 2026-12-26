@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet href="https://flux.3o14.com/feed.xsl" type="text/xsl"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+    <title>flux:3.14</title>
+    <subtitle>Just a flow of carbons and oxygens in my body.</subtitle>
+    <link href="https:&#x2F;&#x2F;flux.3o14.com"/>
+    <link href="https://flux.3o14.com/atom.xml" rel="self" type="application/atom+xml"/>
+    <updated>2025-03-25T17:24:56+05:45</updated>
+    <id>https:&#x2F;&#x2F;flux.3o14.com</id>
+    <entry>
+        <title>OOAD: Mnemonics</title>
+        <link href="https:&#x2F;&#x2F;flux.3o14.com&#x2F;ooad-mnemonics&#x2F;"/>
+        <updated>2025-03-25T17:24:56+05:45</updated>
+        <author><name>flux</name></author>
+        <id>https:&#x2F;&#x2F;flux.3o14.com&#x2F;ooad-mnemonics&#x2F;</id>
+        <content type="html"><![CDATA[
+            
+            <p>So, it's exam time and the first exam is on OOAD (Object Oriented Analysis and Design).
+Reading a lot of lists and memorizing them requires mnemonics. Here are some of the fun
+ones we (yeah not studying alone) <u><em>though virtually</em></u> created for OOAD topics:</p>
+<blockquote>
+<h3 id="phases-of-unified-process"><em>Phases of Unified Process</em></h3>
+<p><u><em><strong>I eat crunchy tacos upstairs with my sons.</strong></em></u></p>
+<ul>
+<li><strong>I</strong> = Inception</li>
+<li><strong>E</strong> at = Elaboration</li>
+<li><strong>C</strong> runchy = Construction</li>
+<li><strong>T</strong> acos = Transition</li>
+</ul>
+<p>And</p>
+<ul>
+<li><strong>"sons"</strong> for all the words ending with "tion".</li>
+<li>"<strong>Up</strong> stairs" for <strong>Unified Process</strong>.</li>
+</ul>
+</blockquote>
+<hr />
+<blockquote>
+<h3 id="different-views-of-object-oriented-analysis"><em>Different views of Object Oriented Analysis</em></h3>
+<p><u><em><strong>Functional US 2 Dollars.</strong></em></u></p>
+<ul>
+<li><strong>Functional</strong> = Functional</li>
+<li><strong>U</strong> S = Use Case</li>
+<li>U <strong>S</strong> = Static</li>
+<li><strong>D</strong> ollars = Dynamic</li>
+<li>U <strong>S</strong> <strong>2</strong> Dollars = State Transition</li>
+<li>US <strong>2</strong> <strong>D</strong> ollars = Deployment</li>
+<li><strong>Dollars</strong> = Concurrency <u><em>getit? con-currency</em></u></li>
+</ul>
+<p>or</p>
+<p><u><em><strong>Fuck-you too, Software Development, You Cunt!</strong></em></u></p>
+<ul>
+<li><strong>F</strong> uck-you = Functional</li>
+</ul>
+<p>too = 2 (there are 2 for S and 2 for D)</p>
+<ul>
+<li><strong>S</strong> oftware = Static</li>
+<li><strong>S</strong> oftware = State Transition</li>
+<li><strong>D</strong> evelopment = Dynamic</li>
+<li><strong>D</strong> evelopment = Deployment</li>
+<li><strong>You</strong> (U) = Use Case</li>
+<li><strong>Cunt</strong> = Concurrency</li>
+</ul>
+<p><u><em>This is a bit too vulgar and violent.</em></u> <u><em>Which is exactly the type of thing you remember instantly.</em></u></p>
+</blockquote>
+<hr />
+<blockquote>
+<h3 id="9-grasp-general-responsibility-assignment-software-patterns-patterns"><em>9 GRASP (General Responsibility Assignment Software Patterns) Patterns</em></h3>
+<p><u><em><strong>God i.e. cunt, doesnt have sex, but sticks together, indirectly making pure babies, which are protected by various polymorphs.</strong></em></u></p>
+<ul>
+<li><strong>God</strong> = Creator</li>
+<li><strong>i.e.</strong> = Information Expert</li>
+<li><strong>cunt</strong> = Controller</li>
+<li><strong>doesn't have sex</strong> = Low Coupling</li>
+<li><strong>but, sticks together</strong> = High Cohesion</li>
+<li><strong>indirectly</strong> = Indirection</li>
+<li><strong>making pure</strong> = Pure Fabrication</li>
+<li><strong>protected by various</strong> = Protected Variations</li>
+<li><strong>polymorphs</strong> = Polymorihism</li>
+</ul>
+</blockquote>
+<hr />
+<blockquote>
+<h3 id="types-of-visibility-in-ooa"><em>Types of Visibility in OOA</em></h3>
+<p><u><em><strong>App Log</strong></em></u></p>
+<ul>
+<li><strong>A</strong> pp = Attribute</li>
+<li>A p <strong>p</strong> = Parameter</li>
+<li><strong>Lo</strong> g = Local</li>
+<li>Lo <strong>g</strong> = Global</li>
+</ul>
+</blockquote>
+
+            <hr/>
+            <p><i>You might be wondering how I know that you're awesome!</i><br/> Because I know you read this via RSS.</p>
+        ]]></content>
+    </entry>
+</feed>
+

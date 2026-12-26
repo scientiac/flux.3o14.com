@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet href="https://flux.3o14.com/feed.xsl" type="text/xsl"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+    <title>flux:3.14</title>
+    <subtitle>Just a flow of carbons and oxygens in my body.</subtitle>
+    <link href="https:&#x2F;&#x2F;flux.3o14.com"/>
+    <link href="https://flux.3o14.com/atom.xml" rel="self" type="application/atom+xml"/>
+    <updated>2026-04-08T19:35:22+05:45</updated>
+    <id>https:&#x2F;&#x2F;flux.3o14.com</id>
+    <entry>
+        <title>Potato Overload</title>
+        <link href="https:&#x2F;&#x2F;flux.3o14.com&#x2F;potato-overload&#x2F;"/>
+        <updated>2026-04-08T19:35:22+05:45</updated>
+        <author><name>flux</name></author>
+        <id>https:&#x2F;&#x2F;flux.3o14.com&#x2F;potato-overload&#x2F;</id>
+        <content type="html"><![CDATA[
+            
+            <p>I must say, <a class="u-in-reply-to" href="https://log.preranasubedi.com.np/food-1/">Aalu Dam</a> is very tasty.</p>
+<p><u><em>But, even more tasty when paru makes it.</em></u></p>
+<p>I'm eagerly waiting for the next recipe. <u><em>gimme something fasfasfasss</em></u></p>
+
+            <hr/>
+            <p><i>You might be wondering how I know that you're awesome!</i><br/> Because I know you read this via RSS.</p>
+        ]]></content>
+    </entry>
+    <entry>
+        <title>Bring me Recipes!</title>
+        <link href="https:&#x2F;&#x2F;flux.3o14.com&#x2F;bring-me-recipes&#x2F;"/>
+        <updated>2026-02-26T16:30:22+05:45</updated>
+        <author><name>flux</name></author>
+        <id>https:&#x2F;&#x2F;flux.3o14.com&#x2F;bring-me-recipes&#x2F;</id>
+        <content type="html"><![CDATA[
+            
+            <p>I am eagerly waiting for paru for her recipes, her post reflections got me crying so I now need to follow her logs.</p>
+<p><u><em>I love eating. XD</em></u> C'mon! Post some already.</p>
+
+            <hr/>
+            <p><i>You might be wondering how I know that you're awesome!</i><br/> Because I know you read this via RSS.</p>
+        ]]></content>
+    </entry>
+</feed>
+

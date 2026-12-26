@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet href="https://flux.3o14.com/feed.xsl" type="text/xsl"?>
+<rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>flux:3.14</title>
+        <link>https:&#x2F;&#x2F;flux.3o14.com</link>
+        <description>Just a flow of carbons and oxygens in my body.</description>
+        <atom:link href="https://flux.3o14.com/rss.xml" rel="self" type="application/rss+xml" />
+        <item>
+            <title>Roses</title>
+            <link>https:&#x2F;&#x2F;flux.3o14.com&#x2F;roses&#x2F;</link>
+            <pubDate>Fri, 07 Feb 2025 23:30:21 +0545</pubDate>
+            <dc:creator>flux</dc:creator>
+            <guid>https:&#x2F;&#x2F;flux.3o14.com&#x2F;roses&#x2F;</guid>
+            <description><![CDATA[
+                
+                <p><strong>Thorny</strong> yet <em>beautiful</em>. For <code>someone</code> who <del>picked</del> flowers everyday, I didn't pick one today.
+<u><em>Happy roses!</em></u></p>
+
+                <hr/>
+                <p><i>You might be wondering how I know that you're awesome!</i><br/> Because I know you read this via RSS.</p>
+            ]]></description>
+        </item>
+    </channel>
+</rss>
+

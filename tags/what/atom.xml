@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet href="https://flux.3o14.com/feed.xsl" type="text/xsl"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+    <title>flux:3.14</title>
+    <subtitle>Just a flow of carbons and oxygens in my body.</subtitle>
+    <link href="https:&#x2F;&#x2F;flux.3o14.com"/>
+    <link href="https://flux.3o14.com/atom.xml" rel="self" type="application/atom+xml"/>
+    <updated>2026-09-29T18:00:08+05:45</updated>
+    <id>https:&#x2F;&#x2F;flux.3o14.com</id>
+    <entry>
+        <title>People Know?</title>
+        <link href="https:&#x2F;&#x2F;flux.3o14.com&#x2F;hurtful&#x2F;"/>
+        <updated>2026-09-29T18:00:08+05:45</updated>
+        <author><name>flux</name></author>
+        <id>https:&#x2F;&#x2F;flux.3o14.com&#x2F;hurtful&#x2F;</id>
+        <content type="html"><![CDATA[
+            
+            <p><em>"You're just saying that to be hurtful!"</em></p>
+<p><u><em>People Know????</em></u></p>
+<p>ref: <a rel="external" href="https://www.youtube.com/watch?v=9t0pqqjQ6Ro">My Girlfriend Turned into a Worm</a></p>
+
+            <hr/>
+            <p><i>You might be wondering how I know that you're awesome!</i><br/> Because I know you read this via RSS.</p>
+        ]]></content>
+    </entry>
+</feed>
+

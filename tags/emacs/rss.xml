@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet href="https://flux.3o14.com/feed.xsl" type="text/xsl"?>
+<rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>flux:3.14</title>
+        <link>https:&#x2F;&#x2F;flux.3o14.com</link>
+        <description>Just a flow of carbons and oxygens in my body.</description>
+        <atom:link href="https://flux.3o14.com/rss.xml" rel="self" type="application/rss+xml" />
+        <item>
+            <title>Trying out Orgmode</title>
+            <link>https:&#x2F;&#x2F;flux.3o14.com&#x2F;trying-out-orgmode&#x2F;</link>
+            <pubDate>Mon, 31 Mar 2025 22:40:22 +0545</pubDate>
+            <dc:creator>flux</dc:creator>
+            <guid>https:&#x2F;&#x2F;flux.3o14.com&#x2F;trying-out-orgmode&#x2F;</guid>
+            <description><![CDATA[
+                
+                <p>Org mode is one of the "modes" in Emacs. <u><em>Could be the most lazy
+Definition of org-mode till date.</em></u> So, what exactly is orgmode?</p>
+<p>Let's start with "Org". Org is a markup language like Markdown.
+<u><em>Could be the most lazy definition of org-mode till date.</em></u>
+Is it a plain text system of writing documents? I can't exactly
+describe it.</p>
+<blockquote>
+<p>From <strong><a rel="external" href="https://orgmode.org/">orgmode.org</a></strong><br />
+Org is a highly flexible structured plain text file format,
+composed of a few simple, yet versatile, structures — constructed
+to be both simple enough for the novice and powerful enough for
+the expert.</p>
+</blockquote>
+<p>Well, it is a way to take notes, make to-dos and agendas, and organize your
+thoughts, control your whole life.</p>
+<p>And while or is a "typeset," org-mode is the controlling environment.
+For that very typeset. Meaning, org-mode controls the org documents.
+One way to demonstrate is by making tables in org. <u><em>BTW, you can do
+row/columnwise operations in org tables, like in a spreadsheet.</em></u></p>
+<p>I can't write anything because there are way too many things that org
+cand do. <u><em>Ironically, I'm writing this blog in markdown.</em></u></p>
+<p>I have set org-roam up so that I can ditch Obsidian. <u><em>The main
+problem is that I have stopped taking notes (somehow).</em></u> <u><em>And now
+I have found the most beautiful of notebooks that I just want to
+make use of it.</em></u> <u><em>That's what I feel about orgmode.</em></u></p>
+<p><u><em>I scoured the whole internet and didn't find a single GIF of
+orgmode tables in action. --&gt;</em></u> <a rel="external" href="https://youtu.be/cxoE2FhOIgI?si=_VmywiLBej4AdJML&amp;t=261">demo</a></p>
+
+                <hr/>
+                <p><i>You might be wondering how I know that you're awesome!</i><br/> Because I know you read this via RSS.</p>
+            ]]></description>
+        </item>
+        <item>
+            <title>Evil</title>
+            <link>https:&#x2F;&#x2F;flux.3o14.com&#x2F;evil&#x2F;</link>
+            <pubDate>Sun, 30 Mar 2025 16:15:23 +0545</pubDate>
+            <dc:creator>flux</dc:creator>
+            <guid>https:&#x2F;&#x2F;flux.3o14.com&#x2F;evil&#x2F;</guid>
+            <description><![CDATA[
+                
+                <p>So, I am using emacs now. And for a long time vim user, I am very evil.
+My whole life has become an evil mess. I have exam <a href="https://flux.3o14.com/tomorrow">tomorrow</a> and I am
+configuring emacs with my heart's content. Should get back to work now. I don't want
+to fail the exam.</p>
+<p>I don't want this to remain an experiment because I am loving emacs, but it feels ever so
+slightly sluggish than (neo)vim so, lets see. Also I have set up org and org-roam so, hopefully
+I let emacs control my life instead of obsidian now.</p>
+<p><u><em><strong>P.S.</strong> This text is written inside emacs. (In markdown mode.)</em></u></p>
+<p><u><em>You get a mode, I get a mode, Everyone, Everybody, Everything get's a mode.</em></u></p>
+
+                <hr/>
+                <p><i>You might be wondering how I know that you're awesome!</i><br/> Because I know you read this via RSS.</p>
+            ]]></description>
+        </item>
+    </channel>
+</rss>
+
