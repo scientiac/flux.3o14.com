@@ -15,7 +15,7 @@ generate_feeds = true
 
 # enable tags
 taxonomies = [
-    {name = "tags", output = true}
+    {name = "tags", feed=true, output = true}
 ]
 
 # enable code highlighting
