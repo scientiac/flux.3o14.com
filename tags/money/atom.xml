@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet href="https://flux.3o14.com/feed.xsl" type="text/xsl"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+    <title>flux:3.14</title>
+    <subtitle>Just a flow of carbons and oxygens in my body.</subtitle>
+    <link href="https:&#x2F;&#x2F;flux.3o14.com"/>
+    <link href="https://flux.3o14.com/atom.xml" rel="self" type="application/atom+xml"/>
+    <updated>2026-03-14T18:16:24+05:45</updated>
+    <id>https:&#x2F;&#x2F;flux.3o14.com</id>
+    <entry>
+        <title>To Ask for Money</title>
+        <link href="https:&#x2F;&#x2F;flux.3o14.com&#x2F;to-ask-for-money&#x2F;"/>
+        <updated>2026-03-14T18:16:24+05:45</updated>
+        <author><name>flux</name></author>
+        <id>https:&#x2F;&#x2F;flux.3o14.com&#x2F;to-ask-for-money&#x2F;</id>
+        <content type="html"><![CDATA[
+            
+            <p>I never learned about how much to ask for what work I do. I've never worked as a freelancer before and what I decided was to wait for what my employer will judge my worth for the work I do. I did give all my efforts to finish the job in time. I wouldn't say that I worked my ass off, but I did put a lot of effort, some of which got wasted too.</p>
+<p>But, when the time comes to get paid, it doesn't work well for me. First, they judged my worth so low than what I anticipated which made me reject their offer and then I gave them some time to rethink their offer. But now that so many days have gone by with me not getting paid that I feel bad for not negotiating it beforehand.</p>
+<p>I don't know if I should have expected less or if they aren't being very professional. But, I wasn't very professional either. Let's hope they reconsider and I get paid well. <u><em>I know that it's not going to reach my expectations but let's see what happens.</em></u></p>
+
+            <hr/>
+            <p><i>You might be wondering how I know that you're awesome!</i><br/> Because I know you read this via RSS.</p>
+        ]]></content>
+    </entry>
+</feed>
+

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet href="https://flux.3o14.com/feed.xsl" type="text/xsl"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+    <title>flux:3.14</title>
+    <subtitle>Just a flow of carbons and oxygens in my body.</subtitle>
+    <link href="https:&#x2F;&#x2F;flux.3o14.com"/>
+    <link href="https://flux.3o14.com/atom.xml" rel="self" type="application/atom+xml"/>
+    <updated>2026-06-06T19:24:02+05:45</updated>
+    <id>https:&#x2F;&#x2F;flux.3o14.com</id>
+    <entry>
+        <title>Yesterday I Learned</title>
+        <link href="https:&#x2F;&#x2F;flux.3o14.com&#x2F;yesterday-i-learned&#x2F;"/>
+        <updated>2026-06-06T19:24:02+05:45</updated>
+        <author><name>flux</name></author>
+        <id>https:&#x2F;&#x2F;flux.3o14.com&#x2F;yesterday-i-learned&#x2F;</id>
+        <content type="html"><![CDATA[
+            
+            <h3 id="1-speakers-can-act-as-mics">1. Speakers can act as mics.</h3>
+<p>Ref: <a rel="external" href="https://www.youtube.com/watch?v=xpBt4AgkGXE">Speaker as a Microphone - Why can a speaker work as a microphone?</a><br />
+<u><em>I forgot where I learned about it.</em></u></p>
+<p>Similar to how motors when spinned produce electricity, the diaphram of the speaker can also be vibrated to produce a varying signal
+that resembles the input sound. <u><em>That makes sense.</em></u></p>
+<h3 id="2-moden-wi-fi-routers-use-the-property-of-wave-to-have-constructive-and-destructive-interference-with-each-other-to-direct-the-radio-signal-toward-the-device">2. Moden WI-FI routers use the property of wave to have constructive and destructive interference with each other to direct the radio signal toward the device.</h3>
+<p>Source: <a rel="external" href="https://www.youtube.com/watch?v=IFqI11SIGXo">Steel Absorbs Gas Like a Sponge</a></p>
+<p>Instead of pointing the router/antenna toward the device, it changes the phase of an array of signal/wave being transmitted to constructively interfere toward the zone of the device, and destructively interfere on other regions. <u><em>I ahd almost forgotten that there are more than one ways to imporve things...</em></u></p>
+<h3 id="3-there-exists-cells-extracted-from-a-human-that-hasn-t-died-since-1951">3. There exists cells extracted from a human that hasn't died since 1951.</h3>
+<p>Source: <a rel="external" href="https://youtu.be/KBKpuJttC3Y?si=8tEpW4RYHMc8Up2P">Michael Discovered A New Way To Make Twins</a></p>
+<p>There is an immortalized cell line used in scientific research called HeLa. These cells are durable and prolific, allowing for extensive applications in scientific study and medical research. It is derived from cervical cancer cells taken on February 8, 1951, from Henrietta Lacks, a 31-year-old African-American woman, after whom the line is named. Lacks died of cancer on October 4, 1951. <u><em>Actually, it should be living since - before 1951, because the cells were extracted on 1951, they must have grown before that.</em></u></p>
+<h3 id="4-hypnotism-is-real">4. Hypnotism is Real</h3>
+<p>Source: <a rel="external" href="https://youtu.be/DmGJBZgzZv4?si=OHcmt3AhycYTn9uc">Nikola Tesla Fell In Love With A Pigeon</a></p>
+<p>Michael David Stevens <u><em>Vsauce</em></u> said he believes in it, so I was intreagued, before that video I didn't <u><em>I would even refuse to</em></u> believe that it was real. <u><em>I used to compare it to magic more than science, but it seems I was wrong.</em></u></p>
+
+            <hr/>
+            <p><i>You might be wondering how I know that you're awesome!</i><br/> Because I know you read this via RSS.</p>
+        ]]></content>
+    </entry>
+</feed>
+

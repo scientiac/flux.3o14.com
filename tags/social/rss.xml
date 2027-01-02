@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet href="https://flux.3o14.com/feed.xsl" type="text/xsl"?>
+<rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>flux:3.14</title>
+        <link>https:&#x2F;&#x2F;flux.3o14.com</link>
+        <description>Just a flow of carbons and oxygens in my body.</description>
+        <atom:link href="https://flux.3o14.com/rss.xml" rel="self" type="application/rss+xml" />
+        <item>
+            <title>Bye</title>
+            <link>https:&#x2F;&#x2F;flux.3o14.com&#x2F;bye&#x2F;</link>
+            <pubDate>Tue, 21 Apr 2026 01:24:52 +0545</pubDate>
+            <dc:creator>flux</dc:creator>
+            <guid>https:&#x2F;&#x2F;flux.3o14.com&#x2F;bye&#x2F;</guid>
+            <description><![CDATA[
+                
+                <p>Goodbye originated by people saying <strong>God Be With You</strong> as a phatic, so often and rapidly that over time it mashed together to "godbewiye" and then finally to goodbye.</p>
+<p>So, saying bye is like saying <em>Be With You</em> very rapidly. Which makes saying bye to someone, very romantic to me.</p>
+
+                <hr/>
+                <p><i>You might be wondering how I know that you're awesome!</i><br/> Because I know you read this via RSS.</p>
+            ]]></description>
+        </item>
+    </channel>
+</rss>
+

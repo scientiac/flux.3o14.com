@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet href="https://flux.3o14.com/feed.xsl" type="text/xsl"?>
+<rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>flux:3.14</title>
+        <link>https:&#x2F;&#x2F;flux.3o14.com</link>
+        <description>Just a flow of carbons and oxygens in my body.</description>
+        <atom:link href="https://flux.3o14.com/rss.xml" rel="self" type="application/rss+xml" />
+        <item>
+            <title>Life of Hate</title>
+            <link>https:&#x2F;&#x2F;flux.3o14.com&#x2F;life-of-hate&#x2F;</link>
+            <pubDate>Sat, 08 Feb 2025 15:10:29 +0545</pubDate>
+            <dc:creator>flux</dc:creator>
+            <guid>https:&#x2F;&#x2F;flux.3o14.com&#x2F;life-of-hate&#x2F;</guid>
+            <description><![CDATA[
+                
+                <p>The thing about hate is that it lasts as long as the person wants it to last.
+I have learned to hate things <u><em>I wasn't like this before</em></u> and the more you
+think about it the more hateful stuff you notice.</p>
+<p>Take microsoft windows for instance, I haven't even used it nicely <u><em>yeah I am a linux guy</em></u> but
+I know so many points <u><em>reasons</em></u> to hate it, and once I made my mind saying I hated it, I found more
+and more things to hate it even more.</p>
+<p>Like <strong>love</strong>,  <strong>hate</strong> is also a strong word. And it is <strong>Heavy</strong>. Like love, hate also loses
+it's meaning if used too often and too many times. <u><em>I have used "too" here, don't say that it doesn't,
+too much of anything is bad.</em></u> And that is why I want the things I hate to be small and meaningful
+<u><em>It's kinda like unblocking some people on <code>&lt;your social media here&gt;</code> because the blocklist is getting crowded.</em></u>
+<u><em>What do you mean you've never done it?</em></u> .</p>
+<p>Along with hating, forgiving is essential too. And letting people know what they have
+done wrong to deserve hatred is one of the best things that can be done <u><em>Also one of the
+toughest things though</em></u>. So, the life <u><em>As in, something with life ends faster than something with half-life.</em></u> of hate is as long as you want it to be and so is
+the life of love. <u><em>But we are talking about hate, here.</em></u></p>
+<p>Though I am talking about hate and love here, it isn't really binary. You can have a bit of
+both in something like, I love NixOS <u><em>It's a linux distro.</em></u> but I hate it because it sometimes
+makes a simple things complicated. <u><em>I mean, it'll be doable.</em></u> <u><em>But, at what cost?</em></u> <u><em>Time!</em></u></p>
+<p>Enough of this talking, I have work to do. Lastly, learning to hate is essential, because it
+has a purpose and like love. <u><em>I am feeling</em></u> <u><em>cringe</em></u> <u><em>while writing "love" but not "hate", ohhh me.</em></u></p>
+<p><u><em>Love a little hate a little more. XD</em></u></p>
+
+                <hr/>
+                <p><i>You might be wondering how I know that you're awesome!</i><br/> Because I know you read this via RSS.</p>
+            ]]></description>
+        </item>
+    </channel>
+</rss>
+

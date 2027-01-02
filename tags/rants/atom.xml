@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet href="https://flux.3o14.com/feed.xsl" type="text/xsl"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+    <title>flux:3.14</title>
+    <subtitle>Just a flow of carbons and oxygens in my body.</subtitle>
+    <link href="https:&#x2F;&#x2F;flux.3o14.com"/>
+    <link href="https://flux.3o14.com/atom.xml" rel="self" type="application/atom+xml"/>
+    <updated>2025-03-18T21:54:24+05:45</updated>
+    <id>https:&#x2F;&#x2F;flux.3o14.com</id>
+    <entry>
+        <title>Give and Take (Receive) </title>
+        <link href="https:&#x2F;&#x2F;flux.3o14.com&#x2F;give-and-take&#x2F;"/>
+        <updated>2025-03-18T21:54:24+05:45</updated>
+        <author><name>flux</name></author>
+        <id>https:&#x2F;&#x2F;flux.3o14.com&#x2F;give-and-take&#x2F;</id>
+        <content type="html"><![CDATA[
+            
+            <p>I see many people expecting something in return when they do something
+for someone. Returning a favor. Owing one. All these things are there as
+a norm. Sometimes people expect something to be done out of love. <u><em>or I have
+to do it because I am someone to them. (like your relatives expecting a call
+once in a while.)</em></u> Humans have made giving and taking as inseparable parts of
+a single process.</p>
+<p>I mean, you should return something you
+owe to someone. I am not against that. Taking and not giving back is practically
+stealing. But, it doesn't always have to be a single process. Socially, I feel like
+making things obvious that you did something and telling them that they have to repay
+it somehow is awkward. <u><em>I am going all over the place with this text.</em></u></p>
+<p><u><em>Well, look at open source developers, they get paid in respect (unknowingly) and hate; when it comes to hate (very
+verbally). If they were paid back for what they did for you(Everyone), they would be too happy and also rich.</em></u></p>
+<p>I mean, there are some things that you just give and some things that you just take. <u><em>Two/From
+two different people.</em></u> Like advices, if you are given an advice, you don't owe an advice to them.
+I don't have problems with exchange of things. But being entitled and expecting something
+from someone is what I don't like.</p>
+<p>And the other thing is people being generous and giving a lot for a little thing they did and
+making people think like they owe them back now instead. <u><em>I think you'll understand whom I am
+referring with each they/them.</em></u></p>
+<p>Making promises for a favor is another. <u><em>I will be able to do something for you in the future
+if you give something now.</em></u> I can trust the people I am close to on this. But, strangers? <u><em>Asking
+for vote, huh?</em></u></p>
+<p><u><em><strong>Where am I going with this?</strong></em></u></p>
+<ol>
+<li>I don't want to feel like I owe someone something and someone owes me something.</li>
+<li>I don't expect something in return for some help, don't keep mentioning it.</li>
+<li>I can only help if I can and also if I want to. <u><em>I normally do.</em></u></li>
+<li>I don't trust someone I don't trust and is unreliable. <u><em>Takes twice to know.</em></u></li>
+<li>If it is something I deserve I will get it and if it is something you deserve you'll too.</li>
+<li>Finally, I put myself in other person's place and think for once. <u><em>You should too, it doesn't hurt.</em></u></li>
+<li>Really finally, I won't ask for something I think I am not qualified for or I don't know about just for my profit in it. <u><em>That's something you earn, and you can't get it by  asking for it.</em></u></li>
+<li><u><em>There may be more that I forgot to write while writing this.</em></u></li>
+<li><u><em>In other words: etc.</em></u></li>
+</ol>
+<p><u><em>Best of Luck XD</em></u></p>
+<p>I remembered this while writing this so here you go; this is how giving and receiving should feel like: <u><em>:D</em></u></p>
+<p><u><em>"We are gathered here today on this joyous occasion to celebrate the special love that Monica and Chandler share." "It is a love based on giving and receiving as well as having and sharing. And the love that they give and have is shared and received. And through this having and giving and sharing and receiving, we too can share and love and have and receive."</em></u></p>
+
+            <hr/>
+            <p><i>You might be wondering how I know that you're awesome!</i><br/> Because I know you read this via RSS.</p>
+        ]]></content>
+    </entry>
+    <entry>
+        <title>Legacy Fonts are Pain</title>
+        <link href="https:&#x2F;&#x2F;flux.3o14.com&#x2F;legacy-fonts-are-pain&#x2F;"/>
+        <updated>2025-03-17T23:30:45+05:45</updated>
+        <author><name>flux</name></author>
+        <id>https:&#x2F;&#x2F;flux.3o14.com&#x2F;legacy-fonts-are-pain&#x2F;</id>
+        <content type="html"><![CDATA[
+            
+            <p>Since there is support for almost all characters in Unicode, all devices have been
+able to render all kinds of characters. Characters ranging from Indic to Korean,
+Kanji, Chinese... you name it. Today it is all smooth sailing, if it is written in
+Unicode it works everywhere, hence, UNICODE.</p>
+<p>But, if your language uses non-English characters and your government <u><em>"Everyone" I mean.</em></u> used to use fonts that just
+changed those English characters to your language and everyone <u><em>Mostly old people.</em></u>
+knew that font to be the main way to write in that language. You now are in trouble.</p>
+<p>Those fonts had to be installed and setup so that if they are used they displayed properly.
+Because the "characters" that you see are not understood universally be all computers. Only
+the computer with your "font" installed will be able to show the characters you intended to write
+otherwise, it will fall back to English.</p>
+<p>One of the famous "legacy fonts" is <em>Preeti</em>. It is considered to be THE NEPALI FONT by
+almost all <u><em>old</em></u> people. So, they use it to write documents and make presentations and
+everything they need to do in Nepali. And now, when it reaches to someone else's computer <u><em>(With no Preeti installed.)</em></u>,
+you know what happens. <u><em>All you see is English gibberish.</em></u> The <u><em>old</em></u> people will consider
+that their pen-drive is corrupted or computer has virus and proceed to buy an antivirus.</p>
+<p>I hate dealing with these kinds of fonts. And installing custom fonts on NixOS is almost a
+pain. <u><em>Unless you have already done it once.</em></u> And the fact that it won't work universally
+means that even if you install <em>Preeti</em> on your device, when you send it to someone else
+it just won't work.</p>
+<p>I want you to boo the people if you see them using these kinds of fonts in this day and age.
+Tell them to use an Unicode font that supports their language. <strong>Noto</strong> being an example.</p>
+<p><u><em>And lastly, I just hate dealing with Preeti. aaaaaaaaaaaaaaaa</em></u></p>
+
+            <hr/>
+            <p><i>You might be wondering how I know that you're awesome!</i><br/> Because I know you read this via RSS.</p>
+        ]]></content>
+    </entry>
+</feed>
+
